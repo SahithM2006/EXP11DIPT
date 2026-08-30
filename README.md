@@ -21,6 +21,10 @@ Step5:
 print the characters and its huffmancode.
 
 ## Program:
+## Developed By:
+Sahith M
+## Reg No:
+212224230236
 # expt-11-huffman coding
 ```
 # Step 1: Get the input string
